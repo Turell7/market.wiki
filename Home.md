@@ -1,1 +1,1 @@
-Welcome to the market wiki!
+# Welcome to the wiki page of the **«Market»** project.
